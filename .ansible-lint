@@ -1,0 +1,6 @@
+---
+profile: production
+
+exclude_paths:
+  # Integration fixtures are validated separately by ansible-test.
+  - tests/
