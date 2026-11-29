@@ -46,7 +46,7 @@ EXAMPLES = r'''
     vm_name: WebServer01
     number: 1
     path: "\\\\.\\pipe\\debugpipe"
-    debugger_mode: On
+    debugger_mode: "On"
 
 - name: Disconnect COM 2
   microsoft.hyperv.hv_com_port:
