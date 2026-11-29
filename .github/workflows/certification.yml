@@ -2,8 +2,9 @@
 name: Certification
 
 on:
+  push:
+    branches: ["main", 'stable-*']
   pull_request:
-    branches: ["main"]
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
