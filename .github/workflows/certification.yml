@@ -2,8 +2,9 @@
 name: Certification
 
 on:
+  push:
+    branches: ["main", 'stable-*']
   pull_request:
-    branches: ["main"]
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
@@ -13,4 +14,4 @@ permissions:
 
 jobs:
   certification:
-    uses: eco-ansible-content/collections-standards/.github/workflows/certification.yml@main
+    uses: eco-ansible-content/collections-standards/.github/workflows/certification.yml@49c5370064753b62b01792f25473cf58b05b5d47

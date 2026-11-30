@@ -1,6 +1,6 @@
 # Microsoft Hyper-V Collection for Ansible
 
-[![CI](https://github.com/ansible-collections/microsoft.hyperv/workflows/CI/badge.svg?event=push)](https://github.com/ansible-collections/microsoft.hyperv/actions) [![Codecov](https://img.shields.io/codecov/c/github/ansible-collections/microsoft.hyperv)](https://codecov.io/gh/ansible-collections/microsoft.hyperv)
+[![Certification](https://github.com/ansible-collections/microsoft.hyperv/actions/workflows/certification.yml/badge.svg?branch=main)](https://github.com/ansible-collections/microsoft.hyperv/actions/workflows/certification.yml) [![Codecov](https://img.shields.io/codecov/c/github/ansible-collections/microsoft.hyperv)](https://codecov.io/gh/ansible-collections/microsoft.hyperv)
 
 This collection provides comprehensive automation capabilities for Microsoft Hyper-V environments. It enables users to manage virtual machines, virtual networking, storage, replication, clustering, and advanced Hyper-V features through Ansible playbooks.
 
